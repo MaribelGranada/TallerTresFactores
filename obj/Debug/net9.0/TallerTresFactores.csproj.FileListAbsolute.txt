@@ -1,0 +1,14 @@
+C:\Users\PC_WIM11\TallerTresFactores\bin\Debug\net9.0\TallerTresFactores.exe
+C:\Users\PC_WIM11\TallerTresFactores\bin\Debug\net9.0\TallerTresFactores.deps.json
+C:\Users\PC_WIM11\TallerTresFactores\bin\Debug\net9.0\TallerTresFactores.runtimeconfig.json
+C:\Users\PC_WIM11\TallerTresFactores\bin\Debug\net9.0\TallerTresFactores.dll
+C:\Users\PC_WIM11\TallerTresFactores\bin\Debug\net9.0\TallerTresFactores.pdb
+C:\Users\PC_WIM11\TallerTresFactores\obj\Debug\net9.0\TallerTresFactores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC_WIM11\TallerTresFactores\obj\Debug\net9.0\TallerTresFactores.AssemblyInfoInputs.cache
+C:\Users\PC_WIM11\TallerTresFactores\obj\Debug\net9.0\TallerTresFactores.AssemblyInfo.cs
+C:\Users\PC_WIM11\TallerTresFactores\obj\Debug\net9.0\TallerTresFactores.csproj.CoreCompileInputs.cache
+C:\Users\PC_WIM11\TallerTresFactores\obj\Debug\net9.0\TallerTresFactores.dll
+C:\Users\PC_WIM11\TallerTresFactores\obj\Debug\net9.0\refint\TallerTresFactores.dll
+C:\Users\PC_WIM11\TallerTresFactores\obj\Debug\net9.0\TallerTresFactores.pdb
+C:\Users\PC_WIM11\TallerTresFactores\obj\Debug\net9.0\TallerTresFactores.genruntimeconfig.cache
+C:\Users\PC_WIM11\TallerTresFactores\obj\Debug\net9.0\ref\TallerTresFactores.dll
